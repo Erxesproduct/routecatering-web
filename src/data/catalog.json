@@ -1,0 +1,3242 @@
+{
+  "importedAt": "2026-12-11T05:36:28.471Z",
+  "sourceDomain": "routecatering.mn",
+  "sourceShopId": 27772,
+  "shop": {
+    "name": "Route Catering",
+    "companyName": "Рөүт Катеринг ХХК",
+    "taglineMn": "Амт ба Үнэрийн Төгс Зохицол · Хурал, Хүлээн Авалт & Гэр Бүлийн Зоог",
+    "description": "Telegramm, Whatsapp, Viber: 80303355",
+    "logo": "/images/routecatering-logo.png",
+    "remoteLogo": "https://cdn.zochil.shop/c3eb88e2-5f42-402a-93b3-53251edbc292.png",
+    "phone": "80303355",
+    "email": "Batjargal@route.mn",
+    "address": "Маршал таун хотхон - 109 байр",
+    "facebookUrl": "https://www.facebook.com/CateringByRoute",
+    "instagramUrl": "https://www.instagram.com/catering.ub/",
+    "paymentPolicy": "•\tЗахиалагч төлбөрөө дансаар болон Qpay ашиглана төлөх боломжтой\n•\tТөлбөрийг 100% төлснөөр таны захиалга баталгаажих болно\n•\tТөлбөр нь хийгдээгүй захиалга автоматаар цуцлагдах болохыг анхаарна уу\n•\tОнлайн захиалгыг арга хэмжээ болох өдрөөс дор хаяж 48 цагийн өмнө өгч, төлбөрөө төлж баталгаажуулсан байна.\n•\tХэрэв хугацаа нь бага тохиолдолд бидэнтэй утсаар холбогдож зөвшилцсөний үндсэн дээр өгөх боломжтой\n•\tЗахиалгаа өөрчлөх болон нэмэлт тусгай хүсэлт гарсан тохиолдолд дор хаяж 24 цагийн захиалагч бидэнд мэдэгдэж, зөвшилцөх үүрэгтэй.\n•\tЗахиалга илгээсний дараа хэрэглэгчийн бүртггүүлсэн утас эсвэл имэйл хаягт захиалга баталгаажсан тухай имэйл очих бөгөөд захиалга бүрэн баталгаажна",
+    "deliveryPolicy": "• Хүргэлт болон үйлчилгээний цагийг вэбсайт дээр сонгосон цагийн дагуу биелүүлнэ.\n• Гэнэтийн түгжрэл, цаг агаар, техникийн шалтгаанаар хоцролт гарвал хэрэглэгчид мэдээлнэ.\n• Хэрэглэгч захиалгаа авахдаа хүлээн авах, шалгах үүрэгтэй.\n• 1,0 сая төгрөгөөс дээш үйлчилгээ авч байгаа тохиолдолд бид үнэгүй хүргэлт хийх боломжтой бөгөөд 1 сая төгрөгөөс доош үнийн дүнд хүргэлт хийх боломжгүйг анхаарна уу.\n• Хүргэлтээр авч байгаа бүх хоол нэг удаагийн зориулалтын саванд хүргэгдэх болно.",
+    "termsOfService": "1. Routecatering.mn нь Рөүт венчүрес компанийн албан ёсны вэбсайт бөгөөд үйлчилгээний нөхцөл, журам нь катеринг үйлчилгээ, хүргэлт, хоол ирж авахтай холбоотой үүсэх харилцааг зохицуулахад оршино.\n2. Энэхүү үйлчилгээний нөхцлийн хэрэгжилтэд Рөүт катеринг ХХК /цаашид байгууллага гэх/ хяналт тавина.\n3. Хүний тооноос хамааран 20-30 хүртэлх хүний хоолны захиалгыг өмнөх оройн 18.00 цаг хүртэл, 50 -с дээш хүний захиалгыг багадаа 24 цагийн өмнө баталгаажуулна.\n4. Хоол, үйлчилгээг өөрчлөх болон нэмэлт тусгай хүсэлт үүсгэх тохиолдолд хамгийн багадаа 24 цагийн өмнө 80303355 дугаарт мэдэгдэнэ.\n5. Төлбөр төлж захиалга баталгаажсаны дараа тухайн арга хэмжээнд ажиллах багийг томилж, бэлтгэл ажлыг хангадаг.",
+    "freeDeliveryThresholdMnt": 1000000,
+    "hasQpayReference": true,
+    "bankTransfer": {
+      "bankName": "Хаан Банк",
+      "bankCode": "050000",
+      "accountNumber": "5121072325",
+      "accountName": "Дугарсүрэн Батжаргал"
+    }
+  },
+  "categories": [
+    {
+      "id": 233549,
+      "name": "Катеринг меню",
+      "parentId": null,
+      "level": 0,
+      "children": [
+        {
+          "id": 263319,
+          "name": "Үндсэн хоол",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 263320,
+              "name": "Үхрийн мах",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 263321,
+              "name": "Тахианы мах",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264894,
+              "name": "Гахайн мах",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264893,
+              "name": "Хонины мах",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264895,
+              "name": "Далайн бүтээгдэхүүн",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264896,
+              "name": "Махгүй",
+              "parentId": 263319,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 264890,
+          "name": "Хөнгөн зууш",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 264897,
+              "name": "Үхрийн мах",
+              "parentId": 264890,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264899,
+              "name": "Тахианы мах",
+              "parentId": 264890,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264898,
+              "name": "Далайн бүтээгдэхүүн",
+              "parentId": 264890,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264900,
+              "name": "Cup & Bite",
+              "parentId": 264890,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 263322,
+          "name": "Салад",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 264903,
+              "name": "Махгүй",
+              "parentId": 263322,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264902,
+              "name": "Далайн бүтээгдэхүүн",
+              "parentId": 263322,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264901,
+              "name": "Үхрийн мах",
+              "parentId": 263322,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 263323,
+              "name": "Тахианы мах",
+              "parentId": 263322,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 264889,
+          "name": "Шөл",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 264907,
+              "name": "Махгүй зутан шөл",
+              "parentId": 264889,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264906,
+              "name": "Тахианы мах",
+              "parentId": 264889,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 264905,
+              "name": "Үхрийн мах",
+              "parentId": 264889,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 264891,
+          "name": "Амттан",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 271195,
+              "name": "Маус дессерт",
+              "parentId": 264891,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 271194,
+              "name": "Бялуу",
+              "parentId": 264891,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 271193,
+              "name": "Тарт",
+              "parentId": 264891,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 271192,
+              "name": "Эрүүл амттан",
+              "parentId": 264891,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 264892,
+          "name": "Уух зүйлс",
+          "parentId": 233549,
+          "level": 1,
+          "children": [
+            {
+              "id": 304018,
+              "name": "Жүүс",
+              "parentId": 264892,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 304017,
+              "name": "Ус",
+              "parentId": 264892,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 304016,
+              "name": "Цай",
+              "parentId": 264892,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 304015,
+              "name": "Кофе",
+              "parentId": 264892,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 304013,
+              "name": "Дарс",
+              "parentId": 264892,
+              "level": 2,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 233445,
+      "name": "Багц меню",
+      "parentId": null,
+      "level": 0,
+      "children": [
+        {
+          "id": 233534,
+          "name": "Буффет мэню",
+          "parentId": 233445,
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": 303762,
+          "name": "Гэр бүлийн багц",
+          "parentId": 233445,
+          "level": 1,
+          "children": [
+            {
+              "id": 303763,
+              "name": "Гэр бүлийн багц - 1",
+              "parentId": 303762,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 303764,
+              "name": "Гэр бүлийн багц - 2",
+              "parentId": 303762,
+              "level": 2,
+              "children": []
+            },
+            {
+              "id": 303765,
+              "name": "Гэр бүлийн багц - 3",
+              "parentId": 303762,
+              "level": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 300038,
+          "name": "Bento & Box багц",
+          "parentId": 233445,
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": 233533,
+          "name": "Canape багц",
+          "parentId": 233445,
+          "level": 1,
+          "children": []
+        },
+        {
+          "id": 233532,
+          "name": "Оффис багц",
+          "parentId": 233445,
+          "level": 1,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": 876833,
+      "slug": "cheese-platter-876833",
+      "name": "Cheese platter",
+      "sku": "111",
+      "categoryId": 233549,
+      "categoryIds": [
+        233549
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Бяслаг, хатаасан мах, шинэ жимс, оливын тансаг хослол",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 179000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c6176fe0-e2f5-43bd-8d76-cead312eaf8d.png"
+      ],
+      "shortDescription": "Бяслаг, хатаасан мах, шинэ жимс, оливын тансаг хослол",
+      "description": "Бяслаг, хатаасан мах, шинэ жимс, оливын тансаг хослол",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2026-04-30T17:06:08.811Z",
+      "updatedAt": "2026-05-27T06:02:19.289Z"
+    },
+    {
+      "id": 750376,
+      "slug": "rolled-beef-tenderloin-steak-750376",
+      "name": "Rolled beef tenderloin steak",
+      "sku": "106",
+      "categoryId": 263319,
+      "categoryIds": [
+        263319,
+        263320
+      ],
+      "categoryName": "Үндсэн хоол",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 35900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/63faaa48-9e2f-4142-9ff8-f9998056d343.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-22T06:50:36.295Z",
+      "updatedAt": "2026-05-27T06:59:48.595Z"
+    },
+    {
+      "id": 738616,
+      "slug": "family-set-roasted-whole-chicken-738616",
+      "name": "Family set: Roasted whole chicken",
+      "sku": "105",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 200000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/97755a7a-8957-4555-8db1-13630df3a994.jpg"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-05T04:23:25.574Z",
+      "updatedAt": "2026-05-25T08:16:10.948Z"
+    },
+    {
+      "id": 738587,
+      "slug": "family-set-whole-leg-of-lamb-738587",
+      "name": "Family set: Whole leg of lamb",
+      "sku": "104",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 250000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/5b5ecf35-8dba-4546-913a-8c16c2b8f4b9.jpg"
+      ],
+      "shortDescription": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "description": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-05T04:09:12.073Z",
+      "updatedAt": "2026-05-22T07:29:00.756Z"
+    },
+    {
+      "id": 738581,
+      "slug": "family-set-beef-fillet-set-738581",
+      "name": "Family set: Beef fillet set",
+      "sku": "103",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 250000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/914fb117-56b9-47c2-9153-1bb8cda5ed8e.jpg"
+      ],
+      "shortDescription": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "description": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-05T04:04:31.539Z",
+      "updatedAt": "2026-05-22T07:31:21.425Z"
+    },
+    {
+      "id": 738578,
+      "slug": "family-set-mixed-meat-platter-738578",
+      "name": "Family set: Mixed meat platter",
+      "sku": "102",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Шаржигнуур гадна хальстай, анхилуун өвсөөр амталсан тансаг махны таваг",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 300000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/9650f111-cf5c-4716-af72-b18089724b58.jpg"
+      ],
+      "shortDescription": "Шаржигнуур гадна хальстай, анхилуун өвсөөр амталсан тансаг махны таваг",
+      "description": "Шаржигнуур гадна хальстай, анхилуун өвсөөр амталсан тансаг махны таваг",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-05T03:59:41.057Z",
+      "updatedAt": "2026-05-22T07:33:38.595Z"
+    },
+    {
+      "id": 738570,
+      "slug": "family-set-salmon-fillet-738570",
+      "name": "Family set: Salmon fillet",
+      "sku": "101",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "6–10 хүний ширээ",
+      "price": 300000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c45e5a9b-dbe7-45ed-87c0-08d7283e929b.jpg"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-05T03:55:51.988Z",
+      "updatedAt": "2026-05-22T07:35:32.236Z"
+    },
+    {
+      "id": 738346,
+      "slug": "khuukhdiin-torson-odor-bagts-1-738346",
+      "name": "Хүүхдийн төрсөн өдөр багц : 1",
+      "sku": "100",
+      "categoryId": 233537,
+      "categoryIds": [
+        233537
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 44900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d93e3c17-9e27-4468-afdd-f25711de8351.png",
+        "https://cdn.zochil.shop/11bd25c1-4806-41b7-be95-6fb3ae731032.jpg",
+        "https://cdn.zochil.shop/e421b93e-e598-4928-86ce-0ce912542f5e.webp",
+        "https://cdn.zochil.shop/c1be601c-2bb5-4bad-9812-aae46b5ff8d6.jpg",
+        "https://cdn.zochil.shop/9f2f9d86-1e93-4788-8e2f-48fe24d0d867.webp"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T11:33:23.224Z",
+      "updatedAt": "2026-05-25T08:17:04.741Z"
+    },
+    {
+      "id": 738286,
+      "slug": "khural-uulzalt-salad-bolon-khongon-zuush-bagts-738286",
+      "name": "Хурал уулзалт : Салад болон хөнгөн зууш багц",
+      "sku": "95",
+      "categoryId": 233533,
+      "categoryIds": [
+        233533,
+        233445
+      ],
+      "categoryName": "Canape багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 59900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0d0a034d-6e0e-49cb-9795-da9b0135d443.png",
+        "https://cdn.zochil.shop/b75dbe96-be51-4bea-9dec-0327d3ee835a.jpg",
+        "https://cdn.zochil.shop/a6e626df-28c2-4f01-9ce2-7247d9f568e1.jpg",
+        "https://cdn.zochil.shop/9ecd3ae7-81e7-4c0e-9c0d-8f70f328088a.jpg",
+        "https://cdn.zochil.shop/0bd21bf5-199e-4e65-868f-c17d1db9fcc6.jpg",
+        "https://cdn.zochil.shop/41100be7-710f-460c-8cdf-afa3500e578b.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T09:49:56.989Z",
+      "updatedAt": "2026-05-25T08:18:28.283Z"
+    },
+    {
+      "id": 738283,
+      "slug": "khural-uulzalt-salad-bolon-pizza-burger-bagts-738283",
+      "name": "Хурал уулзалт : Салад болон пизза бургер багц",
+      "sku": "94",
+      "categoryId": 233534,
+      "categoryIds": [
+        233445,
+        233534
+      ],
+      "categoryName": "Буффет мэню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 49900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c818482d-1607-426b-9644-a3eea0758a86.png",
+        "https://cdn.zochil.shop/23b3e8d0-8682-43d7-9e27-cc7016fc545f.jpg",
+        "https://cdn.zochil.shop/64910ba7-1b79-4aaa-bf85-3fae7eac3b8e.jpg",
+        "https://cdn.zochil.shop/1250e959-e75b-41b6-a7d6-38d35e4ea807.jpg",
+        "https://cdn.zochil.shop/c48606d8-0d57-412f-a743-05c4b5045cd2.webp"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T09:29:42.334Z",
+      "updatedAt": "2026-05-25T08:19:59.622Z"
+    },
+    {
+      "id": 738185,
+      "slug": "strawberry-chia-pudding-cup-738185",
+      "name": "Strawberry chia pudding cup",
+      "sku": "93",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271192
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Амттан · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/6799a268-cae0-4ffc-b838-a16c8bf07b3a.png",
+        "https://cdn.zochil.shop/b3d0f57a-0916-4849-93be-d5fab194ac7a.webp"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:27:18.191Z",
+      "updatedAt": "2026-05-25T08:26:08.272Z"
+    },
+    {
+      "id": 738183,
+      "slug": "green-tea-chia-pudding-cup-738183",
+      "name": "Green tea chia pudding cup",
+      "sku": "92",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271192
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Амттан · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/845bbfe6-7f08-41b0-997a-8f6cc6449caf.png",
+        "https://cdn.zochil.shop/329a4cdb-5afc-48c7-afe4-ec4b807c1ff8.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:24:04.120Z",
+      "updatedAt": "2026-05-26T09:55:47.232Z"
+    },
+    {
+      "id": 738180,
+      "slug": "fruit-cup-738180",
+      "name": "Fruit cup",
+      "sku": "91",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271192
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Амттан · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a60f6a49-a794-4d73-aa5b-d5c6472d9b5f.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:21:29.922Z",
+      "updatedAt": "2026-05-25T08:22:03.189Z"
+    },
+    {
+      "id": 738170,
+      "slug": "lemon-tart-738170",
+      "name": "Lemon tart",
+      "sku": "88",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271193
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "servingTag": "Амттан · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1f23c851-94d0-4bf0-82df-64bc8a11b61b.png"
+      ],
+      "shortDescription": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "description": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:10:46.372Z",
+      "updatedAt": "2026-05-26T09:51:38.895Z"
+    },
+    {
+      "id": 738165,
+      "slug": "fruit-tart-738165",
+      "name": "Fruit tart",
+      "sku": "87",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271193
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "servingTag": "Амттан · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/79e3e613-da84-4e26-84ca-c726dc6a98f4.png",
+        "https://cdn.zochil.shop/33d5cbf8-2815-49b3-bf88-19ccb8ed1e63.jpg"
+      ],
+      "shortDescription": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "description": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:05:11.096Z",
+      "updatedAt": "2026-05-26T09:53:23.707Z"
+    },
+    {
+      "id": 738163,
+      "slug": "blueberry-brownie-cake-738163",
+      "name": "Blueberry brownie cake",
+      "sku": "86",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271194
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "servingTag": "Амттан · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fd98af9b-af79-48bf-afb3-9a1094eafdc9.png"
+      ],
+      "shortDescription": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "description": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:03:02.898Z",
+      "updatedAt": "2026-05-26T09:42:43.590Z"
+    },
+    {
+      "id": 738160,
+      "slug": "strawberry-carrot-cake-738160",
+      "name": "Strawberry carrot cake",
+      "sku": "85",
+      "categoryId": 264891,
+      "categoryIds": [
+        264891,
+        271194
+      ],
+      "categoryName": "Амттан",
+      "courseKey": "desserts",
+      "sensoryNote": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "servingTag": "Амттан · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ae9bd37b-790b-4661-bb83-3e59b1c3c6ec.png"
+      ],
+      "shortDescription": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "description": "Гар аргаар жигнэсэн шинэхэн шоколад, жимс, зөөлөн кремний тансаг үнэр",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T07:02:00.274Z",
+      "updatedAt": "2026-05-26T09:41:47.179Z"
+    },
+    {
+      "id": 738079,
+      "slug": "cranberry-brie-and-prosciutto-bruschetta-738079",
+      "name": "Cranberry brie and prosciutto bruschetta",
+      "sku": "83",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/786aa94e-ddeb-46e8-8c26-2652a84b5418.png"
+      ],
+      "shortDescription": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "description": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T06:29:27.629Z",
+      "updatedAt": "2026-05-26T03:34:47.566Z"
+    },
+    {
+      "id": 738077,
+      "slug": "mozarella-procuitto-pickled-peach-738077",
+      "name": "Mozarella procuitto pickled peach",
+      "sku": "82",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/6aeef3b7-9f07-4fa5-ac6d-8ef6d8b80775.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T06:27:26.100Z",
+      "updatedAt": "2026-05-26T03:35:42.062Z"
+    },
+    {
+      "id": 738076,
+      "slug": "mango-proscuitto-wrap-738076",
+      "name": "Mango proscuitto wrap",
+      "sku": "81",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/3f2e1b59-bbde-4312-a5e5-607aa7df3a68.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T06:25:52.193Z",
+      "updatedAt": "2026-05-26T03:36:21.852Z"
+    },
+    {
+      "id": 738074,
+      "slug": "vegetable-dip-stick-738074",
+      "name": "Vegetable dip stick",
+      "sku": "80",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 6900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/6da4fcbb-727f-4791-8c42-d2d36c8a2994.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T06:22:32.491Z",
+      "updatedAt": "2026-05-26T03:36:51.748Z"
+    },
+    {
+      "id": 738049,
+      "slug": "beetroot-mongolian-cheese-bite-738049",
+      "name": "Beetroot mongolian cheese bite",
+      "sku": "78",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/39482efa-cfae-45c4-b5a1-b3c04058a240.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T06:00:10.848Z",
+      "updatedAt": "2026-05-26T03:37:44.414Z"
+    },
+    {
+      "id": 738030,
+      "slug": "watermelon-brie-cheese-bite-738030",
+      "name": "Watermelon brie cheese bite",
+      "sku": "77",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/077a0c83-6897-4800-b82d-c1204c7a2c4e.png"
+      ],
+      "shortDescription": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "description": "Хайлмаг Бри бяслаг, Итали прошутто ба чихэрлэг жимсний амт",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:50:47.979Z",
+      "updatedAt": "2026-05-26T03:38:20.353Z"
+    },
+    {
+      "id": 738025,
+      "slug": "cheese-cracker-738025",
+      "name": "Cheese & Cracker",
+      "sku": "76",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 5900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/16f51588-38c9-49ef-a572-018cd3ad1968.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:48:14.531Z",
+      "updatedAt": "2026-05-26T03:38:45.048Z"
+    },
+    {
+      "id": 738020,
+      "slug": "teriyaki-tofu-wrap-738020",
+      "name": "Teriyaki tofu wrap",
+      "sku": "75",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264900
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 5900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fb7588a6-9f7b-4845-986f-65806fb22acc.png",
+        "https://cdn.zochil.shop/63900baf-b3c5-4ae9-aa81-92c881ee8e6a.jpg"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:45:05.546Z",
+      "updatedAt": "2026-05-26T03:44:40.678Z"
+    },
+    {
+      "id": 738017,
+      "slug": "egg-tuna-caviar-bite-738017",
+      "name": "Egg & tuna caviar bite",
+      "sku": "74",
+      "categoryId": 264900,
+      "categoryIds": [
+        264900,
+        264890
+      ],
+      "categoryName": "Cup & Bite",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d6177400-dd7c-48b0-8b90-f25607d64c8b.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:39:58.937Z",
+      "updatedAt": "2026-05-26T03:45:29.440Z"
+    },
+    {
+      "id": 738014,
+      "slug": "roast-salmon-and-sweet-potato-canap-738014",
+      "name": "Roast salmon and sweet potato canapé",
+      "sku": "73",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264898
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 9900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/16149d49-4038-497e-8917-c1a0b7b04cdb.png"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:34:09.543Z",
+      "updatedAt": "2026-05-26T03:46:05.808Z"
+    },
+    {
+      "id": 738010,
+      "slug": "teriyaki-salmon-bellpepper-bite-738010",
+      "name": "Teriyaki salmon bellpepper bite",
+      "sku": "72",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264898
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 9900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ef544229-afea-4ce2-a19f-848a1010adf3.png"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:31:54.992Z",
+      "updatedAt": "2026-05-26T03:48:33.484Z"
+    },
+    {
+      "id": 738002,
+      "slug": "shrimp-cucumber-bite-738002",
+      "name": "Shrimp cucumber bite",
+      "sku": "71",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264898
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 9900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a415ee0a-89dc-4f4c-a81e-427cd3b8783e.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:20:46.621Z",
+      "updatedAt": "2026-05-26T03:48:46.258Z"
+    },
+    {
+      "id": 737998,
+      "slug": "smoked-salmon-cucumber-roll-737998",
+      "name": "Smoked salmon cucumber roll",
+      "sku": "70",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264898
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cd98a91a-2e58-442c-836f-e1deb76959f1.png"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:18:23.672Z",
+      "updatedAt": "2026-05-26T03:49:46.355Z"
+    },
+    {
+      "id": 737990,
+      "slug": "duck-croquette-bite-737990",
+      "name": "Duck croquette bite",
+      "sku": "69",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264899
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d9c0a065-24a4-4174-b927-00f789268036.png"
+      ],
+      "shortDescription": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "description": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:15:42.324Z",
+      "updatedAt": "2026-05-26T03:50:06.229Z"
+    },
+    {
+      "id": 737982,
+      "slug": "smoked-duck-zucchini-bite-737982",
+      "name": "Smoked duck & zucchini bite",
+      "sku": "68",
+      "categoryId": 264899,
+      "categoryIds": [
+        264899,
+        264890
+      ],
+      "categoryName": "Тахианы мах",
+      "courseKey": "canapes",
+      "sensoryNote": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7162519d-e359-476d-80e1-4678e1bf1e3a.png"
+      ],
+      "shortDescription": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "description": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:10:11.787Z",
+      "updatedAt": "2026-05-26T03:51:27.192Z"
+    },
+    {
+      "id": 737974,
+      "slug": "mango-chicken-skewer-737974",
+      "name": "Mango chicken skewer",
+      "sku": "67",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264899
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cfea2040-3d81-45b7-abc4-9fe2356b784d.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:05:39.140Z",
+      "updatedAt": "2026-05-26T03:51:58.479Z"
+    },
+    {
+      "id": 737959,
+      "slug": "crispy-chicken-wrap-737959",
+      "name": "Crispy chicken wrap",
+      "sku": "66",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264899
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 5900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/33523107-2de4-4b84-a910-025ee65e1f04.png",
+        "https://cdn.zochil.shop/ce49f1ba-aeb0-489d-b2ec-f770a54f5cd1.jpg"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T05:00:41.470Z",
+      "updatedAt": "2026-05-26T03:52:21.304Z"
+    },
+    {
+      "id": 737950,
+      "slug": "bulgogi-beef-skewers-737950",
+      "name": "Bulgogi beef skewers",
+      "sku": "65",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264897
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/45327c6f-bb0a-48c8-bdef-9df758b4545b.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T04:56:41.955Z",
+      "updatedAt": "2026-05-26T04:15:54.149Z"
+    },
+    {
+      "id": 737945,
+      "slug": "beef-ox-tongue-bite-737945",
+      "name": "Beef ox tongue bite",
+      "sku": "64",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264897
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/16cef7e7-adbd-4b93-9711-686913a96107.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T04:49:27.656Z",
+      "updatedAt": "2026-05-26T04:13:35.850Z"
+    },
+    {
+      "id": 737937,
+      "slug": "mini-beef-wellington-737937",
+      "name": "Mini beef wellington",
+      "sku": "63",
+      "categoryId": 264890,
+      "categoryIds": [
+        264890,
+        264897
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 8900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d4bd4c27-1317-4047-ac26-498618c5e77f.png"
+      ],
+      "shortDescription": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "description": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "options": [],
+      "isFeatured": true,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T04:42:32.539Z",
+      "updatedAt": "2026-05-26T04:12:32.033Z"
+    },
+    {
+      "id": 737934,
+      "slug": "roast-beef-mushroom-canape-737934",
+      "name": "Roast beef mushroom canape",
+      "sku": "62",
+      "categoryId": 264897,
+      "categoryIds": [
+        264897,
+        264890
+      ],
+      "categoryName": "Үхрийн мах",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 7900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8ac0e7a8-91c8-4e5d-8fa1-fe568e4d47a9.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T04:38:32.899Z",
+      "updatedAt": "2026-05-26T04:09:17.110Z"
+    },
+    {
+      "id": 737933,
+      "slug": "kofta-beef-wrap-737933",
+      "name": "Kofta beef wrap",
+      "sku": "61",
+      "categoryId": 264897,
+      "categoryIds": [
+        264897,
+        264890
+      ],
+      "categoryName": "Үхрийн мах",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 5900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/20b1fb74-b56b-4e99-9c15-63f298801f77.png",
+        "https://cdn.zochil.shop/52bde6d7-c23a-4f33-b075-f7e87ea37e24.jpg"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-04T04:35:28.885Z",
+      "updatedAt": "2026-05-26T04:08:56.820Z"
+    },
+    {
+      "id": 737339,
+      "slug": "new-year-set-finger-food-737339",
+      "name": "New year set : Finger food",
+      "sku": "60",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 69900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/258f789f-2796-4935-9a85-56e7f99492f7.png",
+        "https://cdn.zochil.shop/9d5da969-1c7b-4d8d-bc2d-283212625abd.jpg",
+        "https://cdn.zochil.shop/dfbb625f-6421-4cc2-9387-732cb0c1f809.jpg",
+        "https://cdn.zochil.shop/53cf7cdc-6b58-46a1-bb1d-f41ec3620aab.jpg",
+        "https://cdn.zochil.shop/68a89171-d71e-4944-9328-2771b6721371.jpg",
+        "https://cdn.zochil.shop/59df691f-62af-407f-87e7-9719b336d4cd.jpg",
+        "https://cdn.zochil.shop/1d2e381a-ab17-41b6-be4d-2917480bf3ed.jpg",
+        "https://cdn.zochil.shop/8c3a0ba3-9446-4964-8e1f-c6c25b1be294.jpg",
+        "https://cdn.zochil.shop/59f546c8-bc7d-441a-a9b7-41b0973ccedb.jpg"
+      ],
+      "shortDescription": "Салад:\n1 . Orange and walnut salad\n2 . Steak salad\nХөнгөн зууш:\n3 . Teriyaki beef skewer\n4 . Roast beef &amp; mushroom\n5 . Mango chicken skewer\n6 . Shrimp cucumber bite\n7 . Egg &amp; caviar bite\n8 . Watermelon brie bite\nДессерт:\n9 . Fruit &amp; cheese bruschetta\n10 . Coffee mousse cake",
+      "description": "Салад:\n1 . Orange and walnut salad\n2 . Steak salad\nХөнгөн зууш:\n3 . Teriyaki beef skewer\n4 . Roast beef &amp; mushroom\n5 . Mango chicken skewer\n6 . Shrimp cucumber bite\n7 . Egg &amp; caviar bite\n8 . Watermelon brie bite\nДессерт:\n9 . Fruit &amp; cheese bruschetta\n10 . Coffee mousse cake",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-03T08:18:57.500Z",
+      "updatedAt": "2026-05-23T10:29:46.349Z"
+    },
+    {
+      "id": 737300,
+      "slug": "new-year-set-2-737300",
+      "name": "New year set # 2",
+      "sku": "59",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 79900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d1dc2e98-da31-49cc-9f15-c9a527d674b8.png",
+        "https://cdn.zochil.shop/f82cdb4c-c67a-4a1e-a6b8-35feefda180d.jpg",
+        "https://cdn.zochil.shop/6d27dcdb-6317-4a7a-926f-da392ce2a67d.jpg",
+        "https://cdn.zochil.shop/d222d074-4156-4837-93dc-535c43a8e3d6.jpg",
+        "https://cdn.zochil.shop/57fe56f8-837a-41e3-a1c6-4487d5164497.jpg",
+        "https://cdn.zochil.shop/6511219c-2220-433f-ac78-e3600abf6e86.jpg",
+        "https://cdn.zochil.shop/7f25623d-bc3a-4714-9025-bb9dc2133215.jpg"
+      ],
+      "shortDescription": "Хөнгөн зууш:\n1 . Cheese &amp; cracker\n2 . Mango croscuitto wrap\nСалад :\n3 . Smoked salmon salad\n4 . Asian beef &amp; green bean salad\nҮндсэн хоол :\n5 . Beef burguignon\n6 . Creamy cajun chicken\n7 . Crispy pork belly\nХачир:\n8 . Egg fried rice\n9 . Penne pasta &amp; ovan roasted vegetable\n10 . Broccoli &amp; red onion\nАмттан :\n11 . Fruit tart\n12 . Strawberyy carrot cake",
+      "description": "Хөнгөн зууш:\n1 . Cheese &amp; cracker\n2 . Mango croscuitto wrap\nСалад :\n3 . Smoked salmon salad\n4 . Asian beef &amp; green bean salad\nҮндсэн хоол :\n5 . Beef burguignon\n6 . Creamy cajun chicken\n7 . Crispy pork belly\nХачир:\n8 . Egg fried rice\n9 . Penne pasta &amp; ovan roasted vegetable\n10 . Broccoli &amp; red onion\nАмттан :\n11 . Fruit tart\n12 . Strawberyy carrot cake",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-03T07:39:58.231Z",
+      "updatedAt": "2026-04-25T05:14:00.478Z"
+    },
+    {
+      "id": 737275,
+      "slug": "new-year-set-1-737275",
+      "name": "New year set # 1",
+      "sku": "58",
+      "categoryId": 265497,
+      "categoryIds": [
+        265497
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "family-sets",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 99900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/13c95a4c-4f6d-492e-9742-dbe7d4173826.png",
+        "https://cdn.zochil.shop/62c3de9a-88d2-4d02-80eb-33d73daaef06.jpg",
+        "https://cdn.zochil.shop/318879fb-cde3-4ee5-b324-b2d833623518.jpg",
+        "https://cdn.zochil.shop/e4e8774d-f760-4399-95da-bfb9f94dcd31.jpg",
+        "https://cdn.zochil.shop/bd2f7583-8c53-459f-87ed-897ef42b3d1e.jpg",
+        "https://cdn.zochil.shop/6ef7c0b2-c5a0-41c7-ba42-f198cc58b58b.jpg",
+        "https://cdn.zochil.shop/f30bae67-14cc-44ff-aabe-37cf501c6fdb.jpg",
+        "https://cdn.zochil.shop/afe422d6-ce49-47c6-adf9-b3009f7f613c.webp"
+      ],
+      "shortDescription": "Шөл:\n1 . Broccoli &amp; cheddar soup\nХөнгөн зууш:\n2 . Mozarella proscuitto pickled peach\n3 . Smoked salmon cucumber roll\nСалад:\n4 . Chicken ceaser salad\n5 . Orange &amp; walnut salad\nҮндсэн хоол:\n6 . Pepper crusted beef fillet steak\n7 . Salmon fillet &amp; creamy sauce\n8. Stuffed chicken breast\nХачир:\n9 . Creamy mashed potato\n10 . Steamed vegetable\n11 . Spicy eggplant &amp; bokchoy\nАмттан:\n12 . Мousse cake\n13 . Fruit tart",
+      "description": "Шөл:\n1 . Broccoli &amp; cheddar soup\nХөнгөн зууш:\n2 . Mozarella proscuitto pickled peach\n3 . Smoked salmon cucumber roll\nСалад:\n4 . Chicken ceaser salad\n5 . Orange &amp; walnut salad\nҮндсэн хоол:\n6 . Pepper crusted beef fillet steak\n7 . Salmon fillet &amp; creamy sauce\n8. Stuffed chicken breast\nХачир:\n9 . Creamy mashed potato\n10 . Steamed vegetable\n11 . Spicy eggplant &amp; bokchoy\nАмттан:\n12 . Мousse cake\n13 . Fruit tart",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-11-03T07:11:23.910Z",
+      "updatedAt": "2026-05-23T10:30:30.653Z"
+    },
+    {
+      "id": 735452,
+      "slug": "mini-beef-khuushuur-735452",
+      "name": "Mini beef khuushuur",
+      "sku": "57",
+      "categoryId": 264890,
+      "categoryIds": [
+        233549,
+        264890,
+        264897
+      ],
+      "categoryName": "Хөнгөн зууш",
+      "courseKey": "canapes",
+      "sensoryNote": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "servingTag": "Хөнгөн зууш · 1 порц",
+      "price": 2000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f5ea557a-6ab1-48a2-aed5-48403cff1a79.png",
+        "https://cdn.zochil.shop/3dec147e-1efd-4b17-a1ad-79de6ccec507.png",
+        "https://cdn.zochil.shop/68a1d4f1-3a1a-4fbc-807d-310d06edb37d.png"
+      ],
+      "shortDescription": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "description": "Хүлээн авалтын ширээг чимэх нэг хазалтын тансаг канапе зууш",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-30T06:27:19.476Z",
+      "updatedAt": "2026-05-26T04:08:20.827Z"
+    },
+    {
+      "id": 729029,
+      "slug": "tsainy-zavsarlaga-bagts-2-729029",
+      "name": "Цайны завсарлага Багц : 2",
+      "sku": "52",
+      "categoryId": 233532,
+      "categoryIds": [
+        233445,
+        233532
+      ],
+      "categoryName": "Оффис багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/14933523-051f-4639-af0f-58aed559ad5d.png",
+        "https://cdn.zochil.shop/0401fd62-166b-40c3-9c3b-0213d7ba54aa.png",
+        "https://cdn.zochil.shop/6dbf9809-4b23-4371-a087-430a78e37135.jpg",
+        "https://cdn.zochil.shop/ab46240f-4e2b-4bc8-aee4-d86910079ae3.jpg",
+        "https://cdn.zochil.shop/6d0d5ccb-97b4-4234-9695-be2757c3e14a.jpg",
+        "https://cdn.zochil.shop/1a7c5ab3-2a7a-46af-8c1f-1a6b932db9e6.png",
+        "https://cdn.zochil.shop/f9db54f2-84aa-474c-b738-e976520c5912.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-21T08:12:35.931Z",
+      "updatedAt": "2026-05-26T04:07:48.030Z"
+    },
+    {
+      "id": 729015,
+      "slug": "tsainy-zavsarlaga-bagts-1-729015",
+      "name": "Цайны завсарлага Багц : 1",
+      "sku": "51",
+      "categoryId": 233532,
+      "categoryIds": [
+        233445,
+        233532
+      ],
+      "categoryName": "Оффис багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 22900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1a3ccacd-af78-4adc-944a-5208d8a1b48d.png",
+        "https://cdn.zochil.shop/89721a91-d55c-4f67-957e-7a4917568e5d.png"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-21T08:01:42.825Z",
+      "updatedAt": "2026-05-26T10:09:59.654Z"
+    },
+    {
+      "id": 649790,
+      "slug": "tsainy-zavsarlaga-bagts-3-649790",
+      "name": "Цайны завсарлага Багц : 3",
+      "sku": "50",
+      "categoryId": 233532,
+      "categoryIds": [
+        233532,
+        233445
+      ],
+      "categoryName": "Оффис багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/16bdb3ca-ffdb-475f-ad42-b135f368a1f3.png",
+        "https://cdn.zochil.shop/6693e197-14e5-4ab0-8fad-a244dcd3f510.jpg",
+        "https://cdn.zochil.shop/b168eb4d-2e56-4ec8-b93d-4e94c86c6ffc.jpg",
+        "https://cdn.zochil.shop/0e71d9e2-8f08-4b04-b113-56f7f2cb0169.jpg",
+        "https://cdn.zochil.shop/60189002-764f-47dd-909b-7df3afb71beb.webp",
+        "https://cdn.zochil.shop/b63150bf-37b9-4644-8bb1-fd901b03c896.jpg",
+        "https://cdn.zochil.shop/0e7ae3f9-5ef2-4eb0-becd-549aa942242b.webp"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:28:38.890Z",
+      "updatedAt": "2026-05-26T04:07:05.433Z"
+    },
+    {
+      "id": 649787,
+      "slug": "chicken-coconut-soup-649787",
+      "name": "Chicken coconut soup",
+      "sku": "49",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233530,
+        233549,
+        264889,
+        264906
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ab6a50c4-7223-48c8-b5ff-7d62e0c1e719.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:25:21.874Z",
+      "updatedAt": "2026-05-26T04:06:45.148Z"
+    },
+    {
+      "id": 649785,
+      "slug": "chicken-tom-yum-soup-649785",
+      "name": "Chicken tom yum soup",
+      "sku": "48",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233530,
+        233549,
+        264906,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/50d7f66a-42e6-46de-b7c3-0a39800c525f.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:24:23.225Z",
+      "updatedAt": "2026-05-26T03:55:29.037Z"
+    },
+    {
+      "id": 649780,
+      "slug": "beef-solyanka-soup-649780",
+      "name": "Beef solyanka soup",
+      "sku": "47",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233529,
+        233549,
+        264905,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/dee5acb4-048b-42e5-8460-e2e58b28a77d.png"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:20:33.437Z",
+      "updatedAt": "2026-05-26T03:54:58.387Z"
+    },
+    {
+      "id": 649778,
+      "slug": "khongon-zuush-bagts-1-649778",
+      "name": "Хөнгөн зууш багц : 1",
+      "sku": "46",
+      "categoryId": 233533,
+      "categoryIds": [
+        233445,
+        233533
+      ],
+      "categoryName": "Canape багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 55000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/d62bd4a5-cffa-49bf-af8f-0d272adadc21.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:19:19.211Z",
+      "updatedAt": "2026-05-26T03:54:21.423Z"
+    },
+    {
+      "id": 649776,
+      "slug": "beef-bone-brisket-soup-649776",
+      "name": "Beef bone & brisket soup",
+      "sku": "45",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233529,
+        233549,
+        264905,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 14900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/560f69ec-6d61-4ae2-93a1-4c3bdeacf3bf.png",
+        "https://cdn.zochil.shop/cef768e9-40c6-450c-95e1-ac0a50d50fb6.jpg"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:18:10.651Z",
+      "updatedAt": "2026-05-26T03:54:02.501Z"
+    },
+    {
+      "id": 649774,
+      "slug": "beef-borsche-soup-649774",
+      "name": "Beef borsche soup",
+      "sku": "44",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233529,
+        233549,
+        264905,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0ce97a52-addb-41b6-aed4-39ccde7c71bc.png"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:17:00.416Z",
+      "updatedAt": "2026-05-26T03:53:29.148Z"
+    },
+    {
+      "id": 649772,
+      "slug": "ginger-carrot-soup-649772",
+      "name": "Ginger carrot soup",
+      "sku": "43",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233531,
+        233549,
+        264907,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8df708e1-4ea4-4fcb-ad5a-8784770ffdac.png",
+        "https://cdn.zochil.shop/c94f9578-edc5-4aca-9c84-0a68c64fd314.jpg"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:16:14.884Z",
+      "updatedAt": "2026-05-26T03:53:04.587Z"
+    },
+    {
+      "id": 649770,
+      "slug": "sweet-potato-soup-649770",
+      "name": "Sweet potato soup",
+      "sku": "42",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233531,
+        233549,
+        264907,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 10900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/5895d1a8-2ca2-41a3-8a9b-7dbbe51ef493.png",
+        "https://cdn.zochil.shop/33cae385-37c0-465a-922c-c90ef8337e95.jpg"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:15:06.809Z",
+      "updatedAt": "2026-05-26T03:52:41.628Z"
+    },
+    {
+      "id": 649768,
+      "slug": "broccoli-and-cheddar-soup-649768",
+      "name": "Broccoli and cheddar soup",
+      "sku": "41",
+      "categoryId": 233442,
+      "categoryIds": [
+        233442,
+        233531,
+        233549,
+        264907,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 10900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a9a407c5-e4a2-4369-8fb9-7be659183581.png"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:14:03.544Z",
+      "updatedAt": "2026-05-26T04:17:33.027Z"
+    },
+    {
+      "id": 649767,
+      "slug": "creamy-pumpkin-soup-649767",
+      "name": "Creamy pumpkin soup",
+      "sku": "40",
+      "categoryId": 233531,
+      "categoryIds": [
+        233531,
+        233442,
+        233549,
+        264907,
+        264889
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "soups",
+      "sensoryNote": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "servingTag": "Халуун шөл · 1 аяга",
+      "price": 10900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e13c86ad-3e7b-4f0e-a35a-cf319ef4a4db.png"
+      ],
+      "shortDescription": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "description": "Халуун уур савссан, цөцгийтэй зөөлөн зутан шөл",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:13:04.302Z",
+      "updatedAt": "2026-05-26T04:17:50.241Z"
+    },
+    {
+      "id": 649763,
+      "slug": "beef-steak-salad-649763",
+      "name": "Beef steak salad",
+      "sku": "39",
+      "categoryId": 233526,
+      "categoryIds": [
+        233526,
+        233549,
+        264901,
+        263322
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 15900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/2ed30d8d-9d68-4b90-a078-a1ab25edd60a.png"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:08:32.704Z",
+      "updatedAt": "2026-05-26T04:18:06.694Z"
+    },
+    {
+      "id": 649761,
+      "slug": "asian-beef-green-bean-salad-649761",
+      "name": "Asian beef green bean salad",
+      "sku": "37",
+      "categoryId": 233526,
+      "categoryIds": [
+        233526,
+        233549,
+        263322,
+        264901
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 15900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/274b5e50-4a27-4b89-990a-754c9b3e0d76.png",
+        "https://cdn.zochil.shop/6a20522e-1510-4b00-bfbc-0a0241eea274.png",
+        "https://cdn.zochil.shop/5882be83-6d7d-4b10-b29a-77ed185e844b.jpg"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:06:27.916Z",
+      "updatedAt": "2026-05-28T04:39:33.189Z"
+    },
+    {
+      "id": 649760,
+      "slug": "smoked-salmon-salad-649760",
+      "name": "Smoked salmon salad",
+      "sku": "36",
+      "categoryId": 233527,
+      "categoryIds": [
+        233527,
+        263322,
+        264902,
+        233549
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 15900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b4b82bb9-cddc-4e78-9cc5-1b814a06370f.png"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:05:27.724Z",
+      "updatedAt": "2026-05-26T04:18:49.169Z"
+    },
+    {
+      "id": 649759,
+      "slug": "mango-chicken-salad-649759",
+      "name": "Mango chicken salad",
+      "sku": "35",
+      "categoryId": 233527,
+      "categoryIds": [
+        233527,
+        263323,
+        263322
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 15900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fa956f0c-ad18-47a6-b2a0-dbc9a183d665.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:04:34.540Z",
+      "updatedAt": "2026-05-26T04:19:49.744Z"
+    },
+    {
+      "id": 643850,
+      "slug": "pear-broccoli-salad-643850",
+      "name": "Pear & Broccoli salad",
+      "sku": "32",
+      "categoryId": 233528,
+      "categoryIds": [
+        233528,
+        233549,
+        263322,
+        264903
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/051f74ff-cd2a-496f-898b-c81edd248f70.png",
+        "https://cdn.zochil.shop/62abb9a2-0fc9-4236-a686-daadd0f05fd4.png",
+        "https://cdn.zochil.shop/fca99321-1fad-42a3-a765-4d33dd85b2f9.jpg"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:36:50.013Z",
+      "updatedAt": "2026-05-26T04:20:04.631Z"
+    },
+    {
+      "id": 643849,
+      "slug": "orange-and-walnut-salad-643849",
+      "name": "Orange and walnut salad",
+      "sku": "31",
+      "categoryId": 233528,
+      "categoryIds": [
+        233528,
+        233549,
+        263322,
+        264903
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 12900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/bebea360-145b-47cf-b415-f64f64df3f21.png"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:35:57.663Z",
+      "updatedAt": "2026-05-26T04:20:56.054Z"
+    },
+    {
+      "id": 643847,
+      "slug": "crispy-tofu-avocado-salad-643847",
+      "name": "Crispy tofu & avocado salad",
+      "sku": "30",
+      "categoryId": 233528,
+      "categoryIds": [
+        233528,
+        233549,
+        263322,
+        264903
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 13900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1c9ab581-362f-4359-841e-a8d128d155c9.png",
+        "https://cdn.zochil.shop/83366738-1276-4503-8f3c-09ef08232d41.jpg"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:35:05.357Z",
+      "updatedAt": "2026-05-26T04:21:15.842Z"
+    },
+    {
+      "id": 643846,
+      "slug": "superfood-salad-643846",
+      "name": "Superfood salad",
+      "sku": "29",
+      "categoryId": 233528,
+      "categoryIds": [
+        233528,
+        233549,
+        263322,
+        264903
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "salads",
+      "sensoryNote": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "servingTag": "Шинэ салад · 1 порц",
+      "price": 13900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/817a4bed-8323-408d-bb55-49a4f7ead231.png",
+        "https://cdn.zochil.shop/b4c85959-3e72-4bae-b453-669577590617.jpg"
+      ],
+      "shortDescription": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "description": "Шаржигнуур шинэхэн ногоо, тогоочийн гарын соустай салад",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:34:17.028Z",
+      "updatedAt": "2026-05-26T04:21:43.493Z"
+    },
+    {
+      "id": 643835,
+      "slug": "lentil-mushroom-stew-643835",
+      "name": "Lentil & mushroom stew",
+      "sku": "28",
+      "categoryId": 233556,
+      "categoryIds": [
+        233549,
+        233556,
+        263319,
+        264896
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ab9ec939-e297-497d-b4cd-d8066adb5f6a.webp"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:27:30.052Z",
+      "updatedAt": "2026-05-27T06:07:52.225Z"
+    },
+    {
+      "id": 643834,
+      "slug": "tofu-tikka-masala-643834",
+      "name": "Tofu tikka masala",
+      "sku": "27",
+      "categoryId": 233556,
+      "categoryIds": [
+        233549,
+        233556,
+        263319,
+        264896
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b922700d-67c5-4146-b344-4f93adbaae1f.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:26:04.616Z",
+      "updatedAt": "2026-05-27T06:06:31.113Z"
+    },
+    {
+      "id": 643832,
+      "slug": "soya-meat-broccoli-stir-fry-643832",
+      "name": "Soya meat & broccoli stir fry",
+      "sku": "26",
+      "categoryId": 233556,
+      "categoryIds": [
+        233549,
+        233556,
+        263319,
+        264896
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/20a7ae8c-f2a3-4e5f-ae2a-4472bf45382c.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:23:42.770Z",
+      "updatedAt": "2026-05-27T06:09:01.528Z"
+    },
+    {
+      "id": 643831,
+      "slug": "soya-meat-sweet-potato-curry-stew-643831",
+      "name": "Soya meat & sweet potato curry stew",
+      "sku": "25",
+      "categoryId": 233556,
+      "categoryIds": [
+        233549,
+        233556,
+        263319,
+        264896
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/70f76c01-5a49-4d87-8957-9fa960394eaf.png",
+        "https://cdn.zochil.shop/808ce7ff-fc02-4002-a072-dbfc331712de.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:22:13.196Z",
+      "updatedAt": "2026-05-27T06:09:25.974Z"
+    },
+    {
+      "id": 643814,
+      "slug": "teriyaki-salmon-with-side-dishes-643814",
+      "name": "Teriyaki salmon with side dishes",
+      "sku": "24",
+      "categoryId": 233552,
+      "categoryIds": [
+        233549,
+        233552,
+        263319,
+        264895
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 38900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ad6ef785-b251-4591-8e2d-a8ff06820ab7.png",
+        "https://cdn.zochil.shop/0e9fdb73-9d84-4993-8503-c2f1efc29130.jpg"
+      ],
+      "shortDescription": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "description": "Цитрус, ногоон өвсөөр амталсан зөөлөн шинэхэн яргай загас",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:13:01.772Z",
+      "updatedAt": "2026-05-27T06:11:09.609Z"
+    },
+    {
+      "id": 643812,
+      "slug": "thai-seafood-curry-643812",
+      "name": "Thai seafood curry",
+      "sku": "23",
+      "categoryId": 233552,
+      "categoryIds": [
+        233549,
+        233552,
+        263319,
+        264895
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 35900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/6c10aa6d-08a0-46f0-971d-074710a2bb17.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:09:26.360Z",
+      "updatedAt": "2026-05-27T06:11:36.218Z"
+    },
+    {
+      "id": 643808,
+      "slug": "tilapia-fish-with-lemon-and-garlic-643808",
+      "name": "Tilapia fish with lemon and garlic",
+      "sku": "22",
+      "categoryId": 233552,
+      "categoryIds": [
+        233549,
+        233552,
+        263319,
+        264895
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c554ac59-b7f4-4f00-b0c4-88c058c8ed07.png",
+        "https://cdn.zochil.shop/4a949823-5380-4834-83c8-b86a0c9be1d7.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:05:57.667Z",
+      "updatedAt": "2026-05-27T06:12:13.544Z"
+    },
+    {
+      "id": 643806,
+      "slug": "smoked-pork-spare-ribs-643806",
+      "name": "Smoked pork spare ribs",
+      "sku": "21",
+      "categoryId": 233553,
+      "categoryIds": [
+        233549,
+        233553,
+        263319,
+        264894
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/5142a769-ab27-44d3-a559-5a79d54a463c.png",
+        "https://cdn.zochil.shop/21e18943-3e01-4ca1-b6b1-7e071dee60b9.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:03:55.676Z",
+      "updatedAt": "2026-05-26T04:26:37.311Z"
+    },
+    {
+      "id": 643804,
+      "slug": "crispy-pork-belly-643804",
+      "name": "Crispy pork belly",
+      "sku": "19",
+      "categoryId": 233553,
+      "categoryIds": [
+        233549,
+        233553,
+        263319,
+        264894
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/57c53ae2-76a2-43ce-af0f-78992f643687.png",
+        "https://cdn.zochil.shop/c357dbe1-5065-4c74-9914-5fa12af5f788.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:02:28.765Z",
+      "updatedAt": "2026-05-27T06:13:45.676Z"
+    },
+    {
+      "id": 643803,
+      "slug": "pepper-crusted-duck-breast-643803",
+      "name": "Pepper crusted duck breast",
+      "sku": "18",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 35900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b1c8d8b5-0b30-4928-8d0b-189f2e403ed2.png",
+        "https://cdn.zochil.shop/8a7267cd-125f-41a1-a675-f5d630dbb350.jpg"
+      ],
+      "shortDescription": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "description": "Утсан нугасны гүн амт, зөөлөн ногооны тэнцвэртэй хослол",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T06:01:34.794Z",
+      "updatedAt": "2026-05-27T06:14:38.124Z"
+    },
+    {
+      "id": 643799,
+      "slug": "chicken-tikka-masala-spicy-643799",
+      "name": "Chicken tikka masala /spicy/",
+      "sku": "17",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 30900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/5d435947-073e-421f-8a55-080d7fcc210f.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:59:22.917Z",
+      "updatedAt": "2026-05-27T06:16:27.724Z"
+    },
+    {
+      "id": 643796,
+      "slug": "indian-butter-chicken-curry-643796",
+      "name": "Indian butter chicken curry",
+      "sku": "15",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/10f156ac-52b5-4c6e-b5c5-9b9a4471140c.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:57:15.078Z",
+      "updatedAt": "2026-05-27T06:16:53.521Z"
+    },
+    {
+      "id": 643791,
+      "slug": "karage-chicken-643791",
+      "name": "Karage chicken",
+      "sku": "14",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b493094b-2fdd-4387-a054-1cb2514b64bf.jpg"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:55:17.190Z",
+      "updatedAt": "2026-05-27T06:17:44.348Z"
+    },
+    {
+      "id": 643788,
+      "slug": "teriyaki-chicken-643788",
+      "name": "Teriyaki chicken",
+      "sku": "13",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fc97fef2-4fd0-4433-a569-01d8a5aeddb9.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:54:24.150Z",
+      "updatedAt": "2026-05-27T06:17:56.750Z"
+    },
+    {
+      "id": 643785,
+      "slug": "stuffed-chicken-breast-643785",
+      "name": "Stuffed chicken breast",
+      "sku": "12",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/3f3765b4-3400-4796-aee2-da61ba1e6681.png"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:53:32.751Z",
+      "updatedAt": "2026-05-27T06:18:25.832Z"
+    },
+    {
+      "id": 643770,
+      "slug": "creamy-cajun-chicken-643770",
+      "name": "Creamy cajun chicken",
+      "sku": "10",
+      "categoryId": 233551,
+      "categoryIds": [
+        233549,
+        233551,
+        263319,
+        263321
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b3c0d022-afe9-4b0a-bf29-473651d13c10.jpg"
+      ],
+      "shortDescription": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "description": "Алтлаг шаргал хайрстай, ургамлын цөцгийн тосонд шарсан тахиа",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:46:26.363Z",
+      "updatedAt": "2026-05-26T04:28:53.726Z"
+    },
+    {
+      "id": 643765,
+      "slug": "steamed-lamb-leg-tail-643765",
+      "name": "Steamed lamb leg & tail",
+      "sku": "9",
+      "categoryId": 233554,
+      "categoryIds": [
+        233549,
+        233554,
+        263319,
+        264893,
+        265007
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f4c236c2-8413-4e30-b309-618ab5ded25b.png"
+      ],
+      "shortDescription": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "description": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:39:23.490Z",
+      "updatedAt": "2026-05-26T04:30:02.839Z"
+    },
+    {
+      "id": 643764,
+      "slug": "deep-fried-lamb-ribs-643764",
+      "name": "Deep fried lamb ribs",
+      "sku": "8",
+      "categoryId": 233554,
+      "categoryIds": [
+        233549,
+        233554,
+        263319,
+        264893
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c0d58483-742f-4a06-bbee-606af5fef132.png",
+        "https://cdn.zochil.shop/7164d1ec-e0c7-4dda-92f5-6d3c81d418e7.jpg"
+      ],
+      "shortDescription": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "description": "Розмарин, шарсан сармис, зөөлөн гал дээр жигнэсэн анхилуун хонины гуя",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:37:53.907Z",
+      "updatedAt": "2026-05-26T04:30:43.704Z"
+    },
+    {
+      "id": 643763,
+      "slug": "beef-shepherd-s-pie-643763",
+      "name": "Beef shepherd's pie",
+      "sku": "7",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263319,
+        263320
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/35796aa5-270f-499e-af98-6bae4a533c64.png",
+        "https://cdn.zochil.shop/e21b837d-150c-423c-af80-64fb35a3c007.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:35:35.306Z",
+      "updatedAt": "2026-05-26T04:31:02.729Z"
+    },
+    {
+      "id": 643762,
+      "slug": "pepper-crusted-beef-fillet-steak-643762",
+      "name": "Pepper crusted Beef fillet steak",
+      "sku": "6",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263320,
+        263319
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 38900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/725c33a0-0f1b-4ecf-8bbd-1022735dd35a.png",
+        "https://cdn.zochil.shop/2b9bf533-0050-4a80-8b11-dffb5eade3fd.jpg"
+      ],
+      "shortDescription": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "description": "Шүүслэг үхрийн гол мах, цөцгийн тосны үнэр ба алтлаг жигнэмэг",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:34:24.992Z",
+      "updatedAt": "2026-05-27T06:23:42.072Z"
+    },
+    {
+      "id": 643761,
+      "slug": "beef-stroganoff-643761",
+      "name": "Beef stroganoff",
+      "sku": "5",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263319,
+        263320
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 35900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0d169af9-6669-42ae-ae49-423487b9fe2d.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:33:12.130Z",
+      "updatedAt": "2026-05-27T06:22:45.636Z"
+    },
+    {
+      "id": 643755,
+      "slug": "baked-beef-brisket-643755",
+      "name": "Baked beef brisket",
+      "sku": "4",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263320,
+        263319
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a56cede4-7c23-4a13-9a73-bc4aa42af7df.png",
+        "https://cdn.zochil.shop/7f37cfd8-50a7-4cf1-b5ae-e047ab9255b3.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:26:01.637Z",
+      "updatedAt": "2026-05-27T06:22:26.564Z"
+    },
+    {
+      "id": 643754,
+      "slug": "beef-broccoli-643754",
+      "name": "Beef broccoli",
+      "sku": "3",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263320,
+        263319
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 31900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/e4714be8-f83a-48ba-8a13-a274f5a28bcf.png",
+        "https://cdn.zochil.shop/36f4c69f-8ba4-48df-a7bd-fbf207396cb6.jpg"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:24:43.233Z",
+      "updatedAt": "2026-05-27T06:21:19.507Z"
+    },
+    {
+      "id": 643750,
+      "slug": "beef-burgiugnon-with-side-dishes-643750",
+      "name": "Beef burgiugnon with side dishes",
+      "sku": "2",
+      "categoryId": 233550,
+      "categoryIds": [
+        233549,
+        233550,
+        263320,
+        263319
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 29900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/12f0e8ca-1b80-4a29-a7de-a11be0de8e51.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T05:12:44.150Z",
+      "updatedAt": "2026-05-27T06:20:08.861Z"
+    },
+    {
+      "id": 643744,
+      "slug": "sicilian-goulash-643744",
+      "name": "Sicilian goulash",
+      "sku": "1",
+      "categoryId": 233550,
+      "categoryIds": [
+        233550,
+        233549,
+        263320,
+        263319
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "main-courses",
+      "sensoryNote": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "servingTag": "Үндсэн халуун хоол",
+      "price": 30900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/09d2de13-7c43-4abf-84ea-94f4a6e4f492.png"
+      ],
+      "shortDescription": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "description": "Тогоочийн шинэхэн бэлтгэсэн халуун амт, анхилуун үнэртэй зоог",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-23T04:58:48.365Z",
+      "updatedAt": "2026-05-27T06:05:22.048Z"
+    },
+    {
+      "id": 730256,
+      "slug": "celebration-set-1-730256",
+      "name": "Celebration set : 1",
+      "sku": "54",
+      "categoryId": 233534,
+      "categoryIds": [
+        233445,
+        233534
+      ],
+      "categoryName": "Буффет мэню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 52900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/312be5a7-99a9-4634-9a86-3a729b190cfa.png",
+        "https://cdn.zochil.shop/2f4ab833-82cd-44df-b89e-1960e1f3faed.jpg",
+        "https://cdn.zochil.shop/ecc73f3c-e2b7-4de0-ba59-31a14f98ca15.png",
+        "https://cdn.zochil.shop/6449d59c-6975-4348-be17-7fe7109fcac7.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-22T10:13:52.808Z",
+      "updatedAt": "2026-05-26T06:31:53.223Z"
+    },
+    {
+      "id": 730437,
+      "slug": "celebration-set-2-730437",
+      "name": "Celebration set : 2",
+      "sku": "55",
+      "categoryId": 233534,
+      "categoryIds": [
+        233445,
+        233534
+      ],
+      "categoryName": "Буффет мэню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 68000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/45318e91-86ad-4391-a1cd-c1c0acd28344.png",
+        "https://cdn.zochil.shop/3e2344a1-8acd-471c-be01-2d80755c1ace.webp",
+        "https://cdn.zochil.shop/fe087382-286c-4ef9-902b-172d80c0a717.jpg",
+        "https://cdn.zochil.shop/c88c6e04-928e-46e9-966b-082436e60a3d.jpg",
+        "https://cdn.zochil.shop/33dfb750-e15b-44bf-8ba6-67cc6dafa570.jpg",
+        "https://cdn.zochil.shop/2b51e57c-cb53-48d8-a4c9-dd15e6cc5098.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-23T03:46:06.033Z",
+      "updatedAt": "2026-05-26T06:32:45.539Z"
+    },
+    {
+      "id": 730097,
+      "slug": "khongon-zuush-bagts-2-730097",
+      "name": "Хөнгөн зууш багц : 2",
+      "sku": "53",
+      "categoryId": 233533,
+      "categoryIds": [
+        233445,
+        233533
+      ],
+      "categoryName": "Canape багц",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 79000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/286da5ef-9bc5-4d3c-8147-7436a6b46691.jpg"
+      ],
+      "shortDescription": "1.Beef wellington\n2.Beef ox tongue bite\n\n3. Mango chicken\n4. Roasted chicken veggie skewer\n\n5. Smoked salmon cucumber roll\n6. Ham &amp; cheese bite\n\n7. Egg tuna caviar bite\n8. Hazelnut mousse cake\n\n9. Lemon tart\n10. Green tea chia pudding",
+      "description": "1.Beef wellington\n2.Beef ox tongue bite\n\n3. Mango chicken\n4. Roasted chicken veggie skewer\n\n5. Smoked salmon cucumber roll\n6. Ham &amp; cheese bite\n\n7. Egg tuna caviar bite\n8. Hazelnut mousse cake\n\n9. Lemon tart\n10. Green tea chia pudding",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-22T09:59:54.214Z",
+      "updatedAt": "2026-05-26T06:35:26.815Z"
+    },
+    {
+      "id": 649762,
+      "slug": "celebration-set-3-649762",
+      "name": "Celebration set : 3",
+      "sku": "38",
+      "categoryId": 233526,
+      "categoryIds": [
+        233526,
+        233445,
+        233534
+      ],
+      "categoryName": "Катеринг меню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 89000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1c979df7-5b17-4411-afe7-5a960aeb7b8a.png",
+        "https://cdn.zochil.shop/8d40f156-f936-4ebe-ad6e-240a5bc6cf15.jpg",
+        "https://cdn.zochil.shop/50fa0459-8438-4b41-b0db-0c81c2de15ae.jpg",
+        "https://cdn.zochil.shop/793e62a4-6b68-4ef7-82bf-830cb7feec64.jpg",
+        "https://cdn.zochil.shop/491d10c6-96bb-4208-84dc-f75a97da9f66.jpg",
+        "https://cdn.zochil.shop/185a11d0-2a70-4cf4-b82b-661fcb74c2f2.jpg",
+        "https://cdn.zochil.shop/422f9697-42c3-40a7-9128-2a4d474681df.jpg",
+        "https://cdn.zochil.shop/9a18c8b1-6761-435a-bcfa-6102aa68fa09.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-04-28T08:07:42.268Z",
+      "updatedAt": "2026-05-26T06:36:30.329Z"
+    },
+    {
+      "id": 731495,
+      "slug": "celebration-set-4-731495",
+      "name": "Celebration set : 4",
+      "sku": "56",
+      "categoryId": 233534,
+      "categoryIds": [
+        233445,
+        233534
+      ],
+      "categoryName": "Буффет мэню",
+      "courseKey": "event-packages",
+      "sensoryNote": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "servingTag": "1 хүний багц үнэ",
+      "price": 105000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cf89d785-612d-4650-b473-2516b959d009.png",
+        "https://cdn.zochil.shop/4581f763-dd25-430e-9604-0e0aac6e7be4.jpg",
+        "https://cdn.zochil.shop/6ab36b78-7799-49df-bd6e-781db21b2df3.jpg",
+        "https://cdn.zochil.shop/b4cae192-3ffa-4640-a12a-c7dbd7ac8cf8.jpg",
+        "https://cdn.zochil.shop/a70097ff-258c-451d-bc54-aa9cb3a6a672.jpg",
+        "https://cdn.zochil.shop/b356c0ec-16fc-4076-ab9a-18ef454f4196.jpg",
+        "https://cdn.zochil.shop/4518f2cb-b308-451b-8094-6c5e9b5f1764.jpg",
+        "https://cdn.zochil.shop/8912bd1d-74da-479e-9cd0-99b4b3d13a30.jpg"
+      ],
+      "shortDescription": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "description": "Арга хэмжээ, хурал уулзалтад бүрэн нийцсэн тогоочийн тусгай багц",
+      "options": [],
+      "isFeatured": false,
+      "isOnSale": false,
+      "createdAt": "2025-10-24T04:20:37.563Z",
+      "updatedAt": "2026-05-26T06:37:42.733Z"
+    }
+  ]
+}

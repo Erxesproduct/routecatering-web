@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  /* Route Catering Official Identity: Botanical Forest (#3D5A4C / #21342B) + Warm Roasted Amber & Linen */
+  --bg-linen: #FAF5EB;
+  --bg-parchment: #F2E9DA;
+  --forest: #3D5A4C;
+  --forest-deep: #1E3128;
+  --espresso: #1B1613;
+  --espresso-muted: #5F544B;
+  --saffron: #C87D28;
+  --glaze-berry: #9E2F2B;
+  --cream-ink: #F5F0E3;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-linen);
+  color: var(--espresso);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-linen);
+  color: var(--espresso);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+/* Mouthwatering editorial plate hover */
+.dish-card {
+  position: relative;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.dish-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px -18px rgba(30, 49, 40, 0.22);
+}
+
+/* Soft rising aroma shimmer for hero */
+@keyframes aroma-float {
+  0%,
+  100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.28;
+  }
+  50% {
+    transform: translateY(-16px) scale(1.06);
+    opacity: 0.44;
+  }
+}
+
+.aroma-glow {
+  animation: aroma-float 7s ease-in-out infinite;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
